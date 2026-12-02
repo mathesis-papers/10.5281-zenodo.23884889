@@ -34,15 +34,15 @@ Mathesis aggregates paper targets and existing shared requests in one task pool 
 
 ## Reading and materials
 
-[Paper site](https://papers.trureturing.org/10.5281-zenodo.23884889/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
+[Paper site](https://papers.trureturing.org/10.5281-zenodo.23884889-proof-of-mathar-s-conjecture-on-oeis-a027182-a-closed-form-and-the-six-term/) · [Frozen PDF](paper.pdf) · [Citation](CITATION.cff)
 
-[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23884889/mathar-a027182-closed-form/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23884889/mathar-a027182-closed-form/en/)
+[中文阅读](https://papers.trureturing.org/10.5281-zenodo.23884889-proof-of-mathar-s-conjecture-on-oeis-a027182-a-closed-form-and-the-six-term/mathar-a027182-closed-form/zh/) · [Read in English](https://papers.trureturing.org/10.5281-zenodo.23884889-proof-of-mathar-s-conjecture-on-oeis-a027182-a-closed-form-and-the-six-term/mathar-a027182-closed-form/en/)
 
 [Proof contributions · 证明贡献](docs/layer-mathesis/CONTRIBUTE.md) · [Mathesis task pool · 总任务榜](https://mathesis-omega-research.apps.chrono-ai.fun/formalizations?view=list)
 
-[Slides](https://papers.trureturing.org/10.5281-zenodo.23884889/mathar-a027182-closed-form/slides/) ([sources](books/mathar-a027182-closed-form/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23884889/mathar-a027182-closed-form/films/) ([sources](books/mathar-a027182-closed-form/films/))
+[Slides](https://papers.trureturing.org/10.5281-zenodo.23884889-proof-of-mathar-s-conjecture-on-oeis-a027182-a-closed-form-and-the-six-term/mathar-a027182-closed-form/slides/) ([sources](books/mathar-a027182-closed-form/slides/)) · [Videos](https://papers.trureturing.org/10.5281-zenodo.23884889-proof-of-mathar-s-conjecture-on-oeis-a027182-a-closed-form-and-the-six-term/mathar-a027182-closed-form/films/) ([sources](books/mathar-a027182-closed-form/films/))
 
-These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23884889/mathesis-materials.json).
+These are publication routes; available built materials are inventoried in [mathesis-materials.json](https://papers.trureturing.org/10.5281-zenodo.23884889-proof-of-mathar-s-conjecture-on-oeis-a027182-a-closed-form-and-the-six-term/mathesis-materials.json).
 
 ## Book and formalization
 
